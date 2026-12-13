@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "Genesis3_VA1")(type "KiCad")(uri "${KIPRJMOD}/library/Genesis3_VA1.kicad_sym")(options "")(descr "Parts for this board"))
+)

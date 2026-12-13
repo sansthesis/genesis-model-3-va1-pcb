@@ -1,0 +1,6 @@
+(version 1)
+
+(rule "footprint silk graphics may be clipped by pad mask"
+	(condition "A.Type == 'Graphic' && B.Type == 'Pad'")
+	(constraint silk_clearance)
+	(severity ignore))

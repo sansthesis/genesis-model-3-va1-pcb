@@ -1,0 +1,211 @@
+(footprint "Sega_Genesis3-VA1-SW2"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Undocumented part: SW2 as built on the VA1: four lands measured on the component-side map; a 6 x 6 mm SMD tact switch (stock EVQQ2 turned 90). Maker not known (no marking read); no datasheet. Source: measured on a 171-7545C from true-scale photo maps. 3D model: SW_SPST_PTS645Sx43SMTR92.step placed on the measured pads.")
+	(property "Reference" ""
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "d82e6749-2187-4d70-a344-7225ef27471f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "134a1dd1-88b0-4f19-8383-a222af11bb7d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "97db3502-0962-4b1b-a5bb-06eebed02ec9")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "302d6430-3250-4759-8b38-2bc1c62a3161")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers yes)
+	(fp_line
+		(start -3 -3.05)
+		(end -2.88 -3.05)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "230a6f2b-7c6b-4cd0-8705-71135d5c35de")
+	)
+	(fp_line
+		(start -3 2.95)
+		(end -3 -3.05)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "3f9387ee-ad77-4116-8c52-d9e6b376666a")
+	)
+	(fp_line
+		(start -2.98 2.95)
+		(end -3 2.95)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "a393b13e-3477-412a-84bf-a3ba18b7bb89")
+	)
+	(fp_line
+		(start -1.02 -3.05)
+		(end 1.12 -3.05)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "2cdb59ab-9b2b-4994-8ab9-2ca089d6cc3e")
+	)
+	(fp_line
+		(start 1.12 2.95)
+		(end -1.12 2.95)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "ec869fbf-0151-44a3-9092-4e05d0cc7906")
+	)
+	(fp_line
+		(start 2.98 -3.05)
+		(end 3 -3.05)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "2699ce58-8240-4256-8d2b-2312d10957e5")
+	)
+	(fp_line
+		(start 3 -3.05)
+		(end 3 2.95)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "bec31f9c-cc20-41b5-932a-af12f63ddf3a")
+	)
+	(fp_line
+		(start 3 2.95)
+		(end 2.98 2.95)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "b835e1bd-c3fd-48f1-8b67-9ef402b58ce8")
+	)
+	(fp_line
+		(start -3.15 -4.2)
+		(end 3.15 -4.2)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "fc377077-ddbe-4ea3-8735-e9362d6c9d02")
+	)
+	(fp_line
+		(start -3.15 4.3)
+		(end -3.15 -4.2)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "82d421fe-60b0-4e71-9bae-ce4140dad9da")
+	)
+	(fp_line
+		(start 3.15 -4.2)
+		(end 3.15 4.3)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "61ce307b-5a4d-438f-bcd9-52b1edcc6c5a")
+	)
+	(fp_line
+		(start 3.15 4.3)
+		(end -3.15 4.3)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "fd5e44fc-85f6-4cdb-b786-6f9fd41ba3dc")
+	)
+	(pad "1" smd rect
+		(at -2.05 3.2)
+		(size 1.4 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "d551352d-8003-47cc-96bb-f1f9c71ef8c8")
+	)
+	(pad "1" smd rect
+		(at -1.95 -3.3)
+		(size 1.4 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "950a71eb-c6c6-4078-8b62-85c93de92378")
+	)
+	(pad "2" smd rect
+		(at 2.05 -3.3)
+		(size 1.4 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "80ceef5c-3757-4982-a6c8-dc791e6c4304")
+	)
+	(pad "2" smd rect
+		(at 2.05 3.4)
+		(size 1.4 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "2daeb9c4-49fb-491f-9a5d-d368f8d58487")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Button_Switch_SMD.3dshapes/SW_SPST_PTS645Sx43SMTR92.step"
+		(offset
+			(xyz 0.025 -0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 -90)
+		)
+	)
+)

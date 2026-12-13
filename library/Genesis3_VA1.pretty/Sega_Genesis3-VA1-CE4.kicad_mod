@@ -1,0 +1,122 @@
+(footprint "Sega_Genesis3-VA1-CE4"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Undocumented part: CE4 as built on the VA1: pads on the leads measured on the solder-side map. Maker not known (no marking read); no datasheet. Source: measured on a 171-7545C from true-scale photo maps. 3D model: CP_Radial_D6.3mm_P2.50mm.step placed on the measured pads.")
+	(property "Reference" ""
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "0c594f43-949a-4b6a-8acc-c6560da8476f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "6f743257-c961-4341-8591-30b0007c4d88")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8b8dcb50-0daa-4da1-820c-454f733e9371")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "75d8e025-5699-470b-9d13-060483aa5445")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start 2.24 -1.99)
+		(end 2.959999 -1.99)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "9f723285-909a-4548-8652-6326f827fcc9")
+	)
+	(fp_line
+		(start 2.6 -2.35)
+		(end 2.6 -1.63)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "2076cca5-2a86-407b-8deb-c85584be71da")
+	)
+	(fp_arc
+		(start -2.727558 -1.803699)
+		(mid 3.014828 1.266376)
+		(end -3.193179 -0.704638)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "756155f0-9002-4e0c-b106-c1b31c7419ec")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 3.65 0)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "65de7268-5d16-45f2-b217-38114a5fae7d")
+	)
+	(pad "1" thru_hole rect
+		(at 2.5 -0.05)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "150c8da7-defd-4cd0-9cdd-20b61fd01046")
+	)
+	(pad "2" thru_hole circle
+		(at -2.5 0.05)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "39dd06f5-cf2e-4a98-8634-89f1c2c6bb8d")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/CP_Radial_D6.3mm_P2.50mm.step"
+		(offset
+			(xyz 1.25 -0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 -180)
+		)
+	)
+)

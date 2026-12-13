@@ -1,0 +1,176 @@
+(footprint "Sega_Genesis3-VA1-OSC1"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "OSC1 as built on the VA1: SG-531P, four pins at the corners measured on both maps; pins 1 OE, 4 GND, 5 OUT, 8 VDD. Source: measured on a 171-7545C from true-scale photo maps. No datasheet link. 3D model: Oscillator_DIP-8.step placed on the measured pads.")
+	(property "Reference" ""
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "1ce27895-7f62-446e-816c-0343ff7beea3")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "c2428a9f-f05d-4ca2-9fb1-37e38e11072d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2a2a27de-499b-41d3-9cd1-c2fbf6fc950e")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "baee10ee-5c65-426f-b305-bd0c6031288e")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -6.45 -6.45)
+		(end 6.45 -6.45)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "fd06a7e7-1948-4de1-906e-f468571deb10")
+	)
+	(fp_line
+		(start -6.45 6.45)
+		(end -6.45 -6.45)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "383989da-499f-45c0-984e-86140313f262")
+	)
+	(fp_line
+		(start 6.45 -6.45)
+		(end 6.45 6.45)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "57d5bc59-919c-40d5-b0e4-937b7f076c4f")
+	)
+	(fp_line
+		(start 6.45 6.45)
+		(end -6.45 6.45)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "51b213cb-6317-496f-a94d-cd5d089fbbbb")
+	)
+	(fp_line
+		(start -6.65 -6.65)
+		(end 6.65 -6.65)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "d01f7e96-00df-45a5-b2a5-2dc8a596c3ae")
+	)
+	(fp_line
+		(start -6.65 6.65)
+		(end -6.65 -6.65)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "1e9736e7-50c0-4533-a42f-a78f52255919")
+	)
+	(fp_line
+		(start 6.65 -6.65)
+		(end 6.65 6.65)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "6dc7c888-1c84-4d50-bc04-baebd4f81b7d")
+	)
+	(fp_line
+		(start 6.65 6.65)
+		(end -6.65 6.65)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "3907b3ff-7029-44f6-9da1-9c0874c26a81")
+	)
+	(pad "1" thru_hole rect
+		(at 3.85 3.85)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "d34dedf0-4df6-4fd7-8c3a-36d882d8384d")
+	)
+	(pad "4" thru_hole circle
+		(at 3.85 -3.85)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "7f6b4c29-b1f8-4dd7-b438-2be09cd15fa4")
+	)
+	(pad "5" thru_hole circle
+		(at -3.85 -3.85)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "5dd6c54b-067a-424a-b33f-74b2f7923a4c")
+	)
+	(pad "8" thru_hole circle
+		(at -3.85 3.85)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "b85de745-b2ea-4593-87af-c2d9c5f21b7b")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Oscillator.3dshapes/Oscillator_DIP-8.step"
+		(offset
+			(xyz 3.81 -3.81 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 -90)
+		)
+	)
+)

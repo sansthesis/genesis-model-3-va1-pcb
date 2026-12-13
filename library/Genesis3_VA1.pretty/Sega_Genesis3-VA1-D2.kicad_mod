@@ -1,0 +1,169 @@
+(footprint "Sega_Genesis3-VA1-D2"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Undocumented part: D2 as built on the VA1: pads on the leads measured on the solder-side map. Maker not known (no marking read); no datasheet. Source: measured on a 171-7545C from true-scale photo maps. 3D model: D_DO-35_SOD27_P7.62mm_Horizontal.step placed on the measured pads.")
+	(property "Reference" ""
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "be0164cf-d981-4409-b012-b15a968207ee")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "730b5bd9-790f-438e-970c-d923f8508b12")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5c377858-6704-4d75-8c90-00cde123ce2b")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e4100664-7c81-4e84-8fcf-6f73a7f2b1d4")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.2 -0.95)
+		(end 1.2 -0.95)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "efc0b771-1df8-456e-8b8b-85546f28b3e2")
+	)
+	(fp_line
+		(start -1.2 0.95)
+		(end -1.2 -0.95)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "4af503b8-436c-440a-80dd-27419ae9e84e")
+	)
+	(fp_line
+		(start 0.8 -0.95)
+		(end 0.8 0.95)
+		(stroke
+			(width 0.3)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "e5c551eb-aa2c-4bc9-a334-a110fb2130d2")
+	)
+	(fp_line
+		(start 1.2 -0.95)
+		(end 1.2 0.95)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "5f13a091-56eb-4d8c-bbef-a98162893319")
+	)
+	(fp_line
+		(start 1.2 0.95)
+		(end -1.2 0.95)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "38c510aa-1ebc-4397-9d7c-6cc3d53776b3")
+	)
+	(fp_line
+		(start -3.599999 -1.1)
+		(end 3.600001 -1.1)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "6079415d-332b-4d44-841e-c373e0475d33")
+	)
+	(fp_line
+		(start -3.599999 1.1)
+		(end -3.599999 -1.1)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "6f5e7560-4ecd-49f7-b9c5-1f93f3fbf44d")
+	)
+	(fp_line
+		(start 3.600001 -1.1)
+		(end 3.600001 1.1)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "b2929ea5-aee8-4a70-b309-b4b5796392c8")
+	)
+	(fp_line
+		(start 3.600001 1.1)
+		(end -3.599999 1.1)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "5f31e4cc-3832-4f6f-9e45-186c77712c26")
+	)
+	(pad "1" thru_hole circle
+		(at 2.500001 0)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "5885cdb5-2c20-455a-b790-0457a906232b")
+	)
+	(pad "2" thru_hole circle
+		(at -2.499999 0)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "e45c14ea-10af-4873-95fd-b0dfdd5923a0")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Diode_THT.3dshapes/D_DO-35_SOD27_P7.62mm_Horizontal.step"
+		(offset
+			(xyz 3.81 -0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 -180)
+		)
+	)
+)
